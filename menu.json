@@ -6,12 +6,12 @@
     {
       "title": "Lampa",
       "icon": "https://lampa.mx/icon.png",
-      "action": "system:launch:http://lampa.mx"
+      "action": "content:http://lampa.mx"
     },
     {
       "title": "OTT Play",
       "icon": "https://ott-play.com/icon.png",
-      "action": "system:launch:http://ott-play.com"
+      "action": "content:http://ott-play.com"
     }
   ]
 }
